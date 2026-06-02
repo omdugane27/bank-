@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # mangoO Microfinance Management
 
 mangoO Microfinance Management is a lightweight, yet powerful software solution for small microfinance institutions. It uses web technologies like PHP, MySQL, JavaScript (with jQuery), and CSS. 
@@ -30,3 +31,6 @@ Password: password
 
 ## Licence
 This software is licensed under the GNU General Public License 3.0, a copy of which can be found in the LICENSE file.
+=======
+# bank-
+>>>>>>> 307fadfe733283ebbf8adaa019d270a55c8d9b5e
