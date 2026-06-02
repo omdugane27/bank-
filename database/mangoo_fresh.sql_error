@@ -1,0 +1,7 @@
+Error performing query <strong>INSERT INTO `custmarried` (`custmarried_id`, `custmarried_status`) VALUES
+(0, 'N/A'),
+(1, 'Single'),
+(2, 'Married'),
+(3, 'Widowed'),
+(4, 'Divorced');
+ : Duplicate entry '1' for key 'PRIMARY'

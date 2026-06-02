@@ -1,0 +1,5 @@
+Error performing query <strong>CREATE TABLE `custmarried` (
+  `custmarried_id` int(11) NOT NULL,
+  `custmarried_status` varchar(15) COLLATE utf8_bin NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_bin;
+ : Table 'custmarried' already exists
